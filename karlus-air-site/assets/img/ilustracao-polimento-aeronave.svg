@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Ilustração simulada por IA de polimento em aeronave">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edf6ff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b2c54"/>
+      <stop offset="1" stop-color="#1e90ff"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b58b37"/>
+      <stop offset="1" stop-color="#f4d27a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#07213f" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" rx="38" fill="url(#bg)"/>
+  <g opacity=".55">
+    <path d="M0 660 C190 610 300 720 510 660 S880 615 1200 680" fill="none" stroke="#cfe0f5" stroke-width="24"/>
+    <path d="M0 595 C230 550 370 625 570 590 S900 530 1200 610" fill="none" stroke="#e4effb" stroke-width="18"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M140 385 C260 260 530 210 830 235 C970 247 1060 292 1115 338 C1137 356 1125 390 1095 393 L705 429 C545 444 350 448 170 433 C132 430 114 412 140 385Z" fill="#fff"/>
+    <path d="M190 417 C425 438 662 423 930 395" stroke="url(#blue)" stroke-width="28" stroke-linecap="round" fill="none"/>
+    <path d="M225 370 C505 395 738 380 1005 355" stroke="url(#gold)" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <path d="M930 238 C995 245 1057 286 1115 338 C1025 326 980 290 930 238Z" fill="#e7eef7"/>
+    <path d="M165 391 L69 352 C50 344 49 316 69 309 L188 271 C214 262 240 287 228 312 L198 375 C193 387 180 397 165 391Z" fill="#f8fbff"/>
+    <g fill="#111827" opacity=".82">
+      <rect x="505" y="274" width="52" height="66" rx="16"/>
+      <rect x="590" y="269" width="52" height="66" rx="16"/>
+      <rect x="675" y="267" width="52" height="66" rx="16"/>
+      <rect x="760" y="270" width="52" height="66" rx="16"/>
+      <rect x="845" y="278" width="52" height="66" rx="16"/>
+    </g>
+  </g>
+  <g transform="translate(258 404)">
+    <path d="M88 136 L109 328" stroke="#1f2937" stroke-width="28" stroke-linecap="round"/>
+    <path d="M172 139 L188 328" stroke="#1f2937" stroke-width="28" stroke-linecap="round"/>
+    <path d="M80 335 L35 391" stroke="#111827" stroke-width="20" stroke-linecap="round"/>
+    <path d="M194 335 L248 391" stroke="#111827" stroke-width="20" stroke-linecap="round"/>
+    <path d="M94 58 C88 113 78 136 62 184 C120 208 174 208 230 183 C206 131 194 91 184 57 Z" fill="#374151"/>
+    <path d="M98 78 C127 97 161 96 188 77" fill="none" stroke="#4f9bff" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="141" cy="31" r="43" fill="#c58d6c"/>
+    <path d="M95 126 C48 149 37 180 18 238" stroke="#c58d6c" stroke-width="28" stroke-linecap="round"/>
+    <path d="M185 126 C218 149 245 180 275 231" stroke="#c58d6c" stroke-width="28" stroke-linecap="round"/>
+    <circle cx="287" cy="239" r="43" fill="#f8fafc" stroke="#111827" stroke-width="14"/>
+    <circle cx="287" cy="239" r="24" fill="#dbeafe"/>
+    <path d="M321 220 C387 184 456 169 532 164" stroke="#60a5fa" stroke-width="14" stroke-linecap="round" opacity=".65"/>
+    <path d="M318 250 C380 240 454 235 530 220" stroke="#93c5fd" stroke-width="10" stroke-linecap="round" opacity=".65"/>
+  </g>
+  <g transform="translate(825 562)">
+    <rect x="0" y="0" width="270" height="104" rx="26" fill="#ffffff" opacity=".95"/>
+    <path d="M42 53 h78" stroke="#1e90ff" stroke-width="14" stroke-linecap="round"/>
+    <path d="M42 78 h138" stroke="#c7d2fe" stroke-width="10" stroke-linecap="round"/>
+    <text x="42" y="38" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#0b2c54">Simulação IA</text>
+    <text x="42" y="96" font-family="Arial, sans-serif" font-size="19" fill="#475569">polimento técnico</text>
+  </g>
+</svg>
